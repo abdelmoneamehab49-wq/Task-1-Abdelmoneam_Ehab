@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blueprint Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">Blueprint Studio</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#basics">Basics</a>
+        <a href="#layout">Layout</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">HTML fundamentals + CSS styling</p>
+          <h1>Build a page that is clear, calm, and easy to scan.</h1>
+          <p class="lead">
+            This static webpage uses semantic HTML, simple sections, and clean spacing to
+            create a layout that feels organized from the first glance.
+          </p>
+
+          <div class="hero-points" aria-label="Highlights">
+            <article>
+              <span>01</span>
+              <strong>Semantic structure</strong>
+              <p>Headings, sections, and figures guide the reader through the content.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <strong>Responsive layout</strong>
+              <p>Grid-based panels stay readable on both wide and narrow screens.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <strong>Clear visuals</strong>
+              <p>Images and color accents break up the text without clutter.</p>
+            </article>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img src="images/studio-hero.svg" alt="Illustration of a clean webpage layout on a desk">
+        </figure>
+      </section>
+
+      <section class="section" id="basics" aria-labelledby="basics-title">
+        <div class="section-heading">
+          <p class="eyebrow">Core building blocks</p>
+          <h2 id="basics-title">Use simple pieces to make the page easy to follow.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>Structure</h3>
+            <p>
+              A strong page starts with a clear hierarchy. One main heading, supporting
+              sections, and short paragraphs make the content feel approachable.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Spacing</h3>
+            <p>
+              Comfortable margins and padding create breathing room, so each section feels
+              separate without needing heavy decoration.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Contrast</h3>
+            <p>
+              Dark text on a light background, plus a few accent colors, keeps the layout
+              lively while still easy to read.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="layout" aria-labelledby="layout-title">
+        <figure class="panel-media">
+          <img src="images/layout-grid.svg" alt="Wireframe showing header, content blocks, and footer areas">
+        </figure>
+
+        <div class="panel-copy">
+          <p class="eyebrow">Layout</p>
+          <h2 id="layout-title">Keep the page balanced and the content grouped by topic.</h2>
+          <p>
+            This design uses a hero, a feature grid, and a visual section to show how
+            different parts of the page can work together without feeling crowded.
+          </p>
+
+          <ul class="checklist">
+            <li>Use headings to introduce each section.</li>
+            <li>Keep line lengths comfortable for reading.</li>
+            <li>Give images enough room to stand out.</li>
+            <li>Let whitespace do some of the organizing.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="eyebrow">Image section</p>
+          <h2 id="gallery-title">Visual examples make the page feel complete.</h2>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-card">
+            <img src="images/card-layout.svg" alt="Illustration of cards arranged in a grid">
+            <figcaption>Card-style blocks for short pieces of content.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="images/workflow.svg" alt="Illustration of a simple content workflow">
+            <figcaption>A small workflow graphic to keep the structure lively.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built with HTML fundamentals and CSS styling.</p>
+    </footer>
+  </div>
+</body>
+</html>

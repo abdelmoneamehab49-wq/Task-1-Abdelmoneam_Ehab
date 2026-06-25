@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Layout wireframe illustration</title>
+  <desc id="desc">A wireframe showing a header, content blocks, and footer areas arranged in a clear structure.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3f7fb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" rx="36" fill="#e9f0f7"/>
+  <rect x="80" y="60" width="1040" height="680" rx="28" fill="url(#paper)" stroke="#cfd9e3"/>
+
+  <rect x="130" y="108" width="940" height="74" rx="20" fill="#122033"/>
+  <rect x="168" y="134" width="130" height="20" rx="10" fill="#e7eef6"/>
+  <rect x="864" y="132" width="84" height="18" rx="9" fill="#0e7c78"/>
+  <rect x="958" y="132" width="84" height="18" rx="9" fill="#d95f39"/>
+
+  <rect x="130" y="216" width="540" height="370" rx="24" fill="#ffffff" stroke="#d7e0ea"/>
+  <rect x="704" y="216" width="366" height="182" rx="24" fill="#ffffff" stroke="#d7e0ea"/>
+  <rect x="704" y="424" width="366" height="162" rx="24" fill="#ffffff" stroke="#d7e0ea"/>
+
+  <rect x="162" y="250" width="184" height="18" rx="9" fill="#0e7c78"/>
+  <rect x="162" y="284" width="350" height="16" rx="8" fill="#d3dde7"/>
+  <rect x="162" y="312" width="294" height="16" rx="8" fill="#d3dde7"/>
+  <rect x="162" y="350" width="450" height="170" rx="20" fill="#dfeaf5"/>
+
+  <rect x="736" y="252" width="130" height="16" rx="8" fill="#d95f39"/>
+  <rect x="736" y="286" width="250" height="16" rx="8" fill="#d3dde7"/>
+  <rect x="736" y="314" width="220" height="16" rx="8" fill="#d3dde7"/>
+  <rect x="736" y="346" width="168" height="18" rx="9" fill="#122033"/>
+
+  <rect x="736" y="460" width="150" height="16" rx="8" fill="#c89522"/>
+  <rect x="736" y="492" width="248" height="16" rx="8" fill="#d3dde7"/>
+  <rect x="736" y="520" width="212" height="16" rx="8" fill="#d3dde7"/>
+  <rect x="736" y="552" width="116" height="18" rx="9" fill="#0e7c78"/>
+
+  <rect x="130" y="614" width="940" height="92" rx="22" fill="#122033"/>
+  <rect x="170" y="646" width="120" height="14" rx="7" fill="#e7eef6"/>
+  <rect x="310" y="646" width="184" height="14" rx="7" fill="#d95f39"/>
+  <rect x="526" y="646" width="154" height="14" rx="7" fill="#c89522"/>
+  <rect x="712" y="646" width="180" height="14" rx="7" fill="#0e7c78"/>
+
+  <circle cx="1042" cy="132" r="20" fill="#dfeaf5"/>
+  <circle cx="1010" cy="160" r="10" fill="#0e7c78"/>
+  <circle cx="976" cy="108" r="12" fill="#d95f39"/>
+</svg>
